@@ -7,4 +7,4 @@
 * [Features](https://github.com/MarijnMolenaar/team-5-repo/wiki/Features)
 
 ## Front-end
-* [optimalizeren]()
+* [Optimalizeren]()
