@@ -2,4 +2,4 @@
 * [Concept](https://github.com/MarijnMolenaar/team-5-repo/wiki/Concept)
 * [Job stories](https://github.com/MarijnMolenaar/team-5-repo/wiki/Job-stories)
 * [Requirements list](https://github.com/MarijnMolenaar/team-5-repo/wiki/Requirements-list)
-* [Wireframes]()
+* [Wireframes](https://github.com/MarijnMolenaar/team-5-repo/wiki/Wireframes)
