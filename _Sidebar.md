@@ -6,5 +6,5 @@
 * [Design & styling](https://github.com/MarijnMolenaar/team-5-repo/wiki/Design-en-styling)
 * [Features](https://github.com/MarijnMolenaar/team-5-repo/wiki/Features)
 
-## Font-end
+## Front-end
 * [optimalizeren]()
