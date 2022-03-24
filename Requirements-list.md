@@ -1,6 +1,6 @@
-# Requiermentlist 
+# Requirements list
 
-voor onze nieuwe app hebben wij ook hiervoor nieuwe verxchillende requierment bedacht en opgeschreven zodat je weet waar je matching applicatie aan moet voldoen. De bedachte requierments zijn op gedeeld in must have, should have en could have. Dit geeft aan hoe belangrijk een requierment is en je zo prioriteiten kan stellen.
+voor onze nieuwe app hebben wij ook hiervoor nieuwe verschillende Requirement bedacht en opgeschreven zodat je weet waar je matching applicatie aan moet voldoen. De bedachte requirements zijn op gedeeld in must have, should have en could have. Dit geeft aan hoe belangrijk een requirements is en je zo prioriteiten kan stellen.
  
 ## Must have
 - De gebruiker moet kunnen inloggen.
