@@ -9,8 +9,11 @@
 ## Front-end
 * [Optimaliseren](https://github.com/MarijnMolenaar/team-5-repo/wiki/Optimaliseren)
 
-## Backend 
-* [Onderzoek](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
+## Onderzoek  
+* [Mongoose -Whitney ](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
+* [Catching error - Tessa ](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
+* [Email registration - Joost ](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
+* [Deployen - Marijn ](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
 
 
 
