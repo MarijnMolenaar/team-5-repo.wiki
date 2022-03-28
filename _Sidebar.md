@@ -11,7 +11,7 @@
 
 ## Onderzoek  
 * [Mongoose -Whitney ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-whitney)
-* [Handling error - Tessa ](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
+* [Handling error - Tessa ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-tessa)
 * [Email registration - Joost ](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
 * [Deployen - Marijn ](https://github.com/MarijnMolenaar/team-5-repo/wiki/_newn)
 
