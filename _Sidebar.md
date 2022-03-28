@@ -10,5 +10,5 @@
 * [Optimaliseren](https://github.com/MarijnMolenaar/team-5-repo/wiki/Optimaliseren)
 
 
-
-* [Samenwerking] (...)
+## Project 
+* [Samenwerking](...)
