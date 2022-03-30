@@ -13,7 +13,7 @@
 * [Mongoose -Whitney ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-whitney)
 * [Handling error - Tessa ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-tessa)
 * [Email registration - Joost ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-joost)
-* [Uglyfy- Marijn ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-marijn)
+* [UglyfyJs- Marijn ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-marijn)
 
 
 
