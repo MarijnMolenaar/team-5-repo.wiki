@@ -15,6 +15,8 @@ By creating a  javascript file you can require the mongoose with this code
 In order for mongoose to interact with mongoDb, Mongoose need to be connected to MongoDb  by using this single line of code 
 
 
+
+
 ``mongoose.connect("mongodb:localhost/name of your database)``
 
 ## Adding data to database  
@@ -90,5 +92,18 @@ The data is not yet saved yet unless we use the `name,save()` method to save it 
      });
 
   To see the result run the matches.js in the terminal 
+
+### Retrieving one or more than one 
+To retrieve one or more matches you can use the 
+
+` findOne() method.`
+
+## Deleting data
+   To delete data or a match you can use the delteOne() method or deleteMany ({}.
+
+`DeleteOne() `: Delete a specific match or data 
+
+`DeleteMany({})`: delete all data/matches 
+
 
 
