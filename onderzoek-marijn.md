@@ -13,5 +13,11 @@ Als dit commando geen versie nummer teruggeeft, installeer dan eerst node:
 
 `node install`
 
+Om een bestand te 'Ugly-fien', wil je het bestand invoeren, samen met een invoeroptie:
+
+`uglifyjs [Bestand] (compress/mangle) [Optie]`
+
+
+
 
 
