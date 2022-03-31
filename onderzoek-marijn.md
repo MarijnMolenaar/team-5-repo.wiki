@@ -17,7 +17,9 @@ Om een bestand te 'Ugly-fien', wil je het bestand invoeren, samen met een invoer
 
 `uglifyjs [Bestand] (compress/mangle) [Optie]`
 
+Kan je een commando niet vinden? OF ben je iets vergeten? Gebruik het volgende commando om een overzicht van alle opties te krijgen:
 
+`uglifyjs -h`
 
 
 
