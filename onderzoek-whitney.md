@@ -105,5 +105,9 @@ To retrieve one or more matches you can use the
 
 `DeleteMany({})`: delete all data/matches 
 
+### Resources 
+https://stackabuse.com/mongoose-with-nodejs-object-data-modeling/
+
+
 
 
