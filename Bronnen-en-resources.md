@@ -6,4 +6,5 @@
 * https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
 * https://attacomsian.com/blog/javascript-dom-get-all-child-nodes-of-an-element#:~:text=To%20get%20all%20child%20nodes,0)%20to%20access%20individual%20nodes
 * https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
+https://stackabuse.com/mongoose-with-nodejs-object-data-modeling/
 
