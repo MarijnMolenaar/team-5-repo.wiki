@@ -69,7 +69,7 @@ Daarna is het gelukt om een error op de pagina te renderen
 <img width="903" alt="Schermafbeelding 2022-04-03 om 21 22 58" src="https://user-images.githubusercontent.com/94309218/161444609-0e93ba69-2af9-4cba-a5db-d411ffbf0c7e.png">
 
 
-En vervolgens moet je de error nog wel in je ijs bestand kunnen aanspreken 
+En vervolgens moet je de error nog wel in je ejs bestand kunnen aanspreken 
 
 <img width="374" alt="Schermafbeelding 2022-04-03 om 21 23 10" src="https://user-images.githubusercontent.com/94309218/161444647-31004acd-6c81-4489-9e0f-c1de146b20d0.png">
 
