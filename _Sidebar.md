@@ -14,7 +14,7 @@
 * [Handling error - Tessa ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-tessa)
 * [Email registration - Joost ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-joost)
 * [UglyfyJs- Marijn ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-marijn)
-* Bronvermelding (https://github.com/MarijnMolenaar/team-5-repo/wiki/Bronnen-en-resources)
+* Bronvermelding(https://github.com/MarijnMolenaar/team-5-repo/wiki/Bronnen-en-resources)
 
 
 
