@@ -17,3 +17,8 @@ door gebruik te maken van issues kunnen ook de docenten goed ziet wat er is gebe
 
 pull request, verschillende branches merchant
 
+wij hebben ook meerdere keren in een call gezeten om dingen te overleggen wie wat ging doen en wat er nog moest gebeuren. of als we ergens niet uit kwamen we even gingen bellen om te kijken of de andere het misschiein wel snapte 
+
+..foto 
+
+Kortom de samenwerking verliep goed! 
