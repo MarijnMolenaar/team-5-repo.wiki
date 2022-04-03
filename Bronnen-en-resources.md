@@ -1,0 +1,9 @@
+**Een overzicht van alle bronnen en resources die we gedurende dit project gebruikt hebben**
+
+* https://github.com/cmda-bt/be-course-21-22/blob/main/examples/mongo_example/server.js
+* https://www.webtrickshome.com/forum/how-to-display-uploaded-image-in-html-using-javascript
+* https://www.youtube.com/watch?v=iw4lvZGBuvA&ab_channel=OstonCodeCypher
+* https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
+* https://attacomsian.com/blog/javascript-dom-get-all-child-nodes-of-an-element#:~:text=To%20get%20all%20child%20nodes,0)%20to%20access%20individual%20nodes
+* https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
+
