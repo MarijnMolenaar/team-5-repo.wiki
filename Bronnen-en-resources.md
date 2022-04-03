@@ -9,3 +9,8 @@
 * https://stackabuse.com/mongoose-with-nodejs-object-data-modeling/
 * https://www.youtube.com/watch?v=DZBGEVgL2eE&t=1212s
 
+* F. (2022, 6 januari). How To Use Nodemailer With Gmail to Send e-mails? - Geek Culture. Medium. Geraadpleegd op 29 maart 2022, van https://medium.com/geekculture/how-to-use-nodemailer-with-gmail-to-send-e-mails-7198e707025dMalek
+
+* P. (2021, 5 mei). Nodemailer Gmail Tutorial | Mailtrap Blog. Mailtrap. Geraadpleegd op 29 maart 2022, van https://mailtrap.io/blog/nodemailer-gmail/Reinman
+
+* A. (2020). Nodemailer :: Nodemailer. Nodemailer. Geraadpleegd op 29 maart 2022, van https://nodemailer.com/about/
