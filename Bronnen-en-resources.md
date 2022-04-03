@@ -8,6 +8,8 @@
 * https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
 * https://stackabuse.com/mongoose-with-nodejs-object-data-modeling/
 * https://www.youtube.com/watch?v=DZBGEVgL2eE&t=1212s
+* https://medium.com/@ShiyaLuo/parsing-forms-with-multiple-submit-buttons-in-node-js-with-express-4-4e5cf46d0bd7
+* https://www.mongodb.com/docs/manual/reference/operator/update/inc/#up._S_inc
 
 * F. (2022, 6 januari). How To Use Nodemailer With Gmail to Send e-mails? - Geek Culture. Medium. Geraadpleegd op 29 maart 2022, van https://medium.com/geekculture/how-to-use-nodemailer-with-gmail-to-send-e-mails-7198e707025dMalek
 
