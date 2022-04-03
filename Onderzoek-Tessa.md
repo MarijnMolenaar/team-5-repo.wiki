@@ -30,4 +30,46 @@ daarna heb ik een javascript bestand gemaakt die user.js heet. in de bestand kom
 
 `isLength( min: 3, max: 20):` Bekijkt of de ingevulde data voldoet aan het aantal karakters.
 
+## Wat ik heb geprobeerd
+
+ik heb verschillende dingen geprobeerd maar werkte allemaal niet en heb het dus uitgecomment en in de versie die online staat verwijderd wat ik allemaal heb geprobeerd is het volgende:
+
+
+
+Const userValidation wat ik nergens uiteindelijk heb gebruikt 
+
+<img width="691" alt="Schermafbeelding 2022-04-03 om 17 36 37" src="https://user-images.githubusercontent.com/94309218/161444322-9884fa9c-4450-4c6f-a9c2-f678577dcfd9.png">
+
+
+Hiermee wilde ik een error in beeld krijgen op de browser
+
+<img width="649" alt="Schermafbeelding 2022-04-03 om 17 35 04" src="https://user-images.githubusercontent.com/94309218/161444359-1e3320aa-6be0-44ef-8607-e6409f634728.png">
+
+
+Het renderen van een fout melding, maar een json bestand werkt niet dus het moet res.render worden 
+
+<img width="570" alt="Schermafbeelding 2022-04-03 om 17 35 16" src="https://user-images.githubusercontent.com/94309218/161444370-dea9c7d8-b3f8-4ae2-a02a-96fe52a17137.png">
+
+
+Dit stond in user.js waar ik de error message uit moet halen, uiteindelijk had het helemaal geen functie
+
+<img width="813" alt="Schermafbeelding 2022-04-03 om 17 38 26" src="https://user-images.githubusercontent.com/94309218/161444312-e997abac-245e-4440-a245-bfac21410a45.png">
+
+## Wat werkte 
+
+Met wat hulp is het mij uiteindelijk gelukt om werkend te krijgen. met de volgende stukken code 
+
+UserValidation weg gehaald
+
+<img width="599" alt="Schermafbeelding 2022-04-03 om 21 22 46" src="https://user-images.githubusercontent.com/94309218/161444564-017b82b2-5471-405f-be94-db8ac07f7fd6.png">
+
+
+Daarna is het gelukt om een error op de pagina te renderen 
+
+<img width="903" alt="Schermafbeelding 2022-04-03 om 21 22 58" src="https://user-images.githubusercontent.com/94309218/161444609-0e93ba69-2af9-4cba-a5db-d411ffbf0c7e.png">
+
+
+En vervolgens moet je de error nog wel in je ijs bestand kunnen aanspreken 
+
+<img width="374" alt="Schermafbeelding 2022-04-03 om 21 23 10" src="https://user-images.githubusercontent.com/94309218/161444647-31004acd-6c81-4489-9e0f-c1de146b20d0.png">
 
