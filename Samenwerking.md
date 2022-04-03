@@ -23,6 +23,9 @@ Via de zogenaamde 'Pull Requests' hebben wij ervoor gezorgd dat de main van onze
 
 Wij hebben ook meerdere keren in een call gezeten om dingen te overleggen wie wat ging doen en wat er nog moest gebeuren. of als we ergens niet uit kwamen we even gingen bellen om te kijken of de andere het misschien wel snapte.
 
-..foto 
+<img width="500" alt="Schermafbeelding 2022-04-04 om 00 16 37" src="https://user-images.githubusercontent.com/94309218/161451371-87a2914c-197f-4eff-9c80-d39abbcdd44b.png">
+
+
+
 
 Kortom de samenwerking verliep goed! 
