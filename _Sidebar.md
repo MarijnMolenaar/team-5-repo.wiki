@@ -3,7 +3,6 @@
 * [Job stories](https://github.com/MarijnMolenaar/team-5-repo/wiki/Job-stories)
 * [Requirements list](https://github.com/MarijnMolenaar/team-5-repo/wiki/Requirements-list)
 * [Wireframes](https://github.com/MarijnMolenaar/team-5-repo/wiki/Wireframes)
-
 * [Features](https://github.com/MarijnMolenaar/team-5-repo/wiki/Features)
 
 ## Front-end
@@ -19,4 +18,4 @@
 
 
 ## Project 
-* [Samenwerking](...)
+* [Samenwerking](https://github.com/MarijnMolenaar/team-5-repo/wiki/Samenwerking)
