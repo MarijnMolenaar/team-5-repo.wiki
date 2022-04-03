@@ -43,6 +43,7 @@ transporter.sendMail(mailOptions, function(error, info){
         }
     });
 ```
+En dat is het! Nodemailer is nu officieel geimplementeerd binnen de applicatie. Eén probleempje is dat deze mails volgens Gmail afkomstig zijn van een zogenaamde Third Party, dus dat het volgens Gmail niet veilig is om deze mails te ontvangen. Om ze te ontvangen moet je deze instelling aanpassen in je Google account, en dan kan je de mailtjes binnen krijgen. 
 
 ## Gebruikte Bronnen
 F. (2022, 6 januari). How To Use Nodemailer With Gmail to Send e-mails? - Geek Culture. Medium. Geraadpleegd op 29 maart 2022, van https://medium.com/geekculture/how-to-use-nodemailer-with-gmail-to-send-e-mails-7198e707025dMalek
