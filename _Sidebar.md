@@ -15,7 +15,7 @@
 * [Email registration - Joost ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-joost)
 * [UglyfyJs- Marijn ](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-marijn)
 
-## Bronvermelding
+## Bronvermelding(https://github.com/MarijnMolenaar/team-5-repo/wiki/Bronnen-en-resources)
 
 
 
