@@ -1,7 +1,7 @@
 # Use Mongoose to object model your database.
 
 ## What is mongoose ?
-Mongoose is a package which helps us interact with MongoDb. It si a javascript layer on topm of MongoDb and in addition adds extra special methods that makes our live easier 
+Mongoose is a package which helps us interact with MongoDb. It is a javascript layer on topm of MongoDb and in addition adds extra special methods that makes our live easier 
 
 ## How to install Mongoose 
 In order to install Mongoose you can use the npm installation method that is 
