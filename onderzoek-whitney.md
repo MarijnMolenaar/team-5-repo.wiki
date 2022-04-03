@@ -105,6 +105,13 @@ To retrieve one or more matches you can use the
 
 `DeleteMany({})`: delete all data/matches 
 
+## Structuur Model 
+
+Hieronder is de structuur van de model die ik gemaakt heb voor de app. Het was me niet helemaal gelukt met het implementeren. We hadden al de code die we nodig hebben voor het ophalen, verwijderen en updaten van data uit de database met de  await db.collection methode .Telkens als ik probeer de code om te zetten naar mongoose, crasht de app de hele tijd. Ik heb 3 dagen daaraan besteden en de studentenassistanten ook om hulp gevraagd maar nog steeds kwam ik niet eruit. 
+
+![image](https://user-images.githubusercontent.com/90154152/161449418-d14ddffa-e561-44be-a92a-3ee572f67bfe.png)
+
+
 
 
 
