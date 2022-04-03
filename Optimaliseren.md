@@ -37,4 +37,6 @@ voor het verkleinen van afbeeldingen heb je verschillende websites, waar je een 
 
 ## Javascript 
 De javascript wordt geoptimaliseerd met behulp van UglifyJS (zie kopje Uglifyjs). Dit zorgt ervoor dat onnodige spaties worden weggehaald, en onnodige tekens uit de code worden verwijderd. Dit zorgt ervoor dat bestanden sneller kunnen worden gelezen waardoor de site sneller aanvoelt. (hier heeft Marijn veder onderzoek naar gedaan) 
+
+Zie het onderzoek omtrent [UglifyJS](https://github.com/MarijnMolenaar/team-5-repo/wiki/onderzoek-marijn) voor meer informatie hierover.
  
