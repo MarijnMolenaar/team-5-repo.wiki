@@ -11,5 +11,8 @@ om onze taken goed bij te houden hebben we gewerkt met projects in github, een s
 Ook hebben we gebruik gemaakt van issues... hier mee konden we .... 
 door gebruik te maken van issues kunnen ook de docenten goed ziet wat er is gebeurd, en waar we eventueel tegen aanliepen en of het is opgelost (closed) 
 
+<img width="768" alt="Schermafbeelding 2022-04-03 om 23 36 06" src="https://user-images.githubusercontent.com/94309218/161449691-1a1224f4-a17e-4bbc-bf07-5b85adeacc31.png">
 
-pull request, issues verschillende branches merchant
+
+
+pull request, verschillende branches merchant
