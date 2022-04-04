@@ -43,10 +43,29 @@
 ***
 
 * https://medium.com/@ShiyaLuo/parsing-forms-with-multiple-submit-buttons-in-node-js-with-express-4-4e5cf46d0bd7
+* Medium
+* Parsing Forms with Multiple Submit Buttons in Node.js with Express 4
+* April 05, 2017
+
+***
 * https://www.mongodb.com/docs/manual/reference/operator/update/inc/#up._S_inc
+* MongoDB 
+* $inc.css-w6w6gh{-webkit-align-self:center;-ms-flex-item-align:center;align-self:center;padding:0 10px;}.css-1dplcm0{border-radius:0 !important;display:initial !important;margin:initial !important;}.css-1l4s55v{margin-top:-175px;position:absolute;padding-bottom:2px;}
+***
 
-* F. (2022, 6 januari). How To Use Nodemailer With Gmail to Send e-mails? - Geek Culture. Medium. Geraadpleegd op 29 maart 2022, van https://medium.com/geekculture/how-to-use-nodemailer-with-gmail-to-send-e-mails-7198e707025dMalek
+* https://medium.com/geekculture/how-to-use-nodemailer-with-gmail-to-send-e-mails-7198e707025dMalek
+* Medium
+* How to Send Emails From Node.js Server Using Gmail?
+* May 16, 2021
+***
 
-* P. (2021, 5 mei). Nodemailer Gmail Tutorial | Mailtrap Blog. Mailtrap. Geraadpleegd op 29 maart 2022, van https://mailtrap.io/blog/nodemailer-gmail/Reinman
+* https://mailtrap.io/blog/nodemailer-gmail/Reinman
+* Mailtrap
+* Nodemailer Gmail Tutorial: Mailtrap Blog
+* May 21, 2021
+***
 
-* A. (2020). Nodemailer :: Nodemailer. Nodemailer. Geraadpleegd op 29 maart 2022, van https://nodemailer.com/about/
+* https://nodemailer.com/about/
+* Mailtrap
+* Nodemailer Gmail Tutorial: Mailtrap Blog
+* May 05, 2021
