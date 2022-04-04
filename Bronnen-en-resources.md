@@ -7,6 +7,7 @@
 
 * https://www.webtrickshome.com/forum/how-to-display-uploaded-image-in-html-using-javascript
 * Webtrickshome
+* Photoshop
 * April 4, 2022
 ***
 
