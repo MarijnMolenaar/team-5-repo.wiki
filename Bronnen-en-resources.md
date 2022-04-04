@@ -19,10 +19,29 @@
 ***
 
 * https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
+* Gist
+* How to store an array in localstorage js
+* Feb 10, 2021
+***
+
 * https://attacomsian.com/blog/javascript-dom-get-all-child-nodes-of-an-element#:~:text=To%20get%20all%20child%20nodes,0)%20to%20access%20individual%20nodes
-* https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
+* Atta
+* How to get the children of an element using JavaScript
+* September 23, 2021
+***
+
 * https://stackabuse.com/mongoose-with-nodejs-object-data-modeling/
+* Stack Abuse
+* Mongoose with Node.js - Object Data Modeling
+* September 14, 2020
+***
+
 * https://www.youtube.com/watch?v=DZBGEVgL2eE&t=1212s
+* Youtube
+* Mongoose Crash Course - Beginner Through Advanced
+* November 23, 2021
+***
+
 * https://medium.com/@ShiyaLuo/parsing-forms-with-multiple-submit-buttons-in-node-js-with-express-4-4e5cf46d0bd7
 * https://www.mongodb.com/docs/manual/reference/operator/update/inc/#up._S_inc
 
