@@ -3,6 +3,8 @@
 * https://github.com/cmda-bt/be-course-21-22/blob/main/examples/mongo_example/server.js
 * GitHub
 * April 4, 2022
+***
+
 
 * https://www.webtrickshome.com/forum/how-to-display-uploaded-image-in-html-using-javascript
 * https://www.youtube.com/watch?v=iw4lvZGBuvA&ab_channel=OstonCodeCypher
