@@ -76,3 +76,9 @@ F. (2022, 6 januari). How To Use Nodemailer With Gmail to Send e-mails? - Geek C
 P. (2021, 5 mei). Nodemailer Gmail Tutorial | Mailtrap Blog. Mailtrap. Geraadpleegd op 29 maart 2022, van https://mailtrap.io/blog/nodemailer-gmail/Reinman
 
 A. (2020). Nodemailer :: Nodemailer. Nodemailer. Geraadpleegd op 29 maart 2022, van https://nodemailer.com/about/
+
+De Oliveira, D., Bongers, C., & Nnamdi, C. (2021, 6 mei). How To Build an SMTP Mail Server with Express, Node, and Gmail. DailyDev. Geraadpleegd op 10 april 2022, van https://daily.dev/blog/how-to-build-an-smtp-mail-server-with-express-node-and-gmail
+
+How to Send Emails with Node.js [3 Different Ways + Code Tutorials]. (2021). Courier. Geraadpleegd op 10 april 2022, van https://www.courier.com/blog/how-to-send-emails-with-node-js/
+
+StackShare. (2021). What are some alternatives to Nodemailer? - StackShare. Geraadpleegd op 10 april 2022, van https://stackshare.io/nodemailer/alternatives#:%7E:text=Twilio%20SendGrid%2C%20Mailgun%2C%20Amazon%20SES,alternatives%20and%20competitors%20to%20Nodemailer.
